@@ -32,6 +32,8 @@ items:
     items:
       - name: Построение roadmap с ИИ-агентом
         href: specifications/roadmap-generation.md
+      - name: Рекомендации активных вакансий
+        href: specifications/vacancy-recommendations.md
       - name: ROADMAP студента
         href: product/roadmap.md
       - name: ИИ-агент построения roadmap
