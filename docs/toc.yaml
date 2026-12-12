@@ -28,6 +28,10 @@ items:
         href: requirements/hackathon.md
       - name: Источники и статус
         href: requirements/sources.md
+  - name: Проектное решение
+    items:
+      - name: ROADMAP студента
+        href: product/roadmap.md
   - name: Справочные материалы
     items:
       - name: Должностные профили
