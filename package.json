@@ -1,0 +1,14 @@
+{
+  "name": "sber-pulse-case-docs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Требования кейса Сбера для хакатона на Diplodoc",
+  "scripts": {
+    "build": "yfm build -i docs -o dist --strict",
+    "start": "npm run build && http-server dist -a 127.0.0.1 -p 8182 -c-1"
+  },
+  "devDependencies": {
+    "@diplodoc/cli": "5.70.3",
+    "http-server": "14.1.1"
+  }
+}

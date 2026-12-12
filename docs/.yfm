@@ -1,0 +1,6 @@
+lang: ru
+search:
+  provider: local
+docs-viewer:
+  logo-options:
+    title: Пульс — кейс Сбера

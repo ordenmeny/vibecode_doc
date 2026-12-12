@@ -1,0 +1,46 @@
+title: Пульс для студентов — кейс Сбера
+href: index.md
+navigation:
+  logo:
+    url: index.html
+    light:
+      text: Пульс — кейс Сбера
+    dark:
+      text: Пульс — кейс Сбера
+  header:
+    rightItems:
+      - type: search
+      - type: controls
+items:
+  - name: Обзор
+    href: index.md
+  - name: Требования заказчика
+    items:
+      - name: Проблема и цель
+        href: requirements/context.md
+      - name: Обязательный baseline
+        href: requirements/baseline.md
+      - name: Данные и пробелы
+        href: requirements/data.md
+      - name: Приёмка и оценка
+        href: requirements/evaluation.md
+      - name: Формат хакатона
+        href: requirements/hackathon.md
+      - name: Источники и статус
+        href: requirements/sources.md
+  - name: Справочные материалы
+    items:
+      - name: Должностные профили
+        href: reference/roles.md
+      - name: Раздел «Развитие» — статьи
+        href: reference/catalog-articles.md
+      - name: Раздел «Развитие» — видео
+        href: reference/catalog-videos.md
+      - name: Раздел «Развитие» — аудио
+        href: reference/catalog-audio.md
+      - name: Тест способностей — логическая секция
+        href: reference/test-logic.md
+      - name: Тест способностей — числовая секция
+        href: reference/test-numeric.md
+      - name: Структура и компетенции Сбера
+        href: reference/sber.md
