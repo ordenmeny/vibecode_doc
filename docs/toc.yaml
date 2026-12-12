@@ -30,6 +30,8 @@ items:
         href: requirements/sources.md
   - name: Проектное решение
     items:
+      - name: Профориентационный тест перед ИИ-чатом
+        href: specifications/orientation-test.md
       - name: Построение roadmap с ИИ-агентом
         href: specifications/roadmap-generation.md
       - name: Рекомендации активных вакансий
