@@ -30,8 +30,12 @@ items:
         href: requirements/sources.md
   - name: Проектное решение
     items:
+      - name: Построение roadmap с ИИ-агентом
+        href: specifications/roadmap-generation.md
       - name: ROADMAP студента
         href: product/roadmap.md
+      - name: ИИ-агент построения roadmap
+        href: technical/roadmap-agent.md
   - name: Справочные материалы
     items:
       - name: Должностные профили
