@@ -34,6 +34,8 @@ items:
         href: specifications/orientation-test.md
       - name: Построение roadmap с ИИ-агентом
         href: specifications/roadmap-generation.md
+      - name: Профориентация абитуриента
+        href: specifications/applicant-guidance.md
       - name: Рекомендации активных вакансий
         href: specifications/vacancy-recommendations.md
       - name: ROADMAP студента
